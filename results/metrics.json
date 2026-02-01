@@ -1,0 +1,50 @@
+{
+  "roc_auc": 0.7724419701048415,
+  "pr_auc": 0.5504021847156993,
+  "report": {
+    "0": {
+      "precision": 0.8770621468926554,
+      "recall": 0.8305157286539696,
+      "f1-score": 0.8531545394592218,
+      "support": 4673.0
+    },
+    "1": {
+      "precision": 0.49714285714285716,
+      "recall": 0.5900527505651846,
+      "f1-score": 0.5396278428669883,
+      "support": 1327.0
+    },
+    "accuracy": 0.7773333333333333,
+    "macro avg": {
+      "precision": 0.6871025020177562,
+      "recall": 0.7102842396095771,
+      "f1-score": 0.6963911911631051,
+      "support": 6000.0
+    },
+    "weighted avg": {
+      "precision": 0.793036663976325,
+      "recall": 0.7773333333333333,
+      "f1-score": 0.7838128850629063,
+      "support": 6000.0
+    }
+  },
+  "model": {
+    "name": "rf",
+    "cv_metric": "average_precision"
+  },
+  "threshold": {
+    "chosen": {
+      "threshold": 0.49265,
+      "precision": 0.49714285714285716,
+      "recall": 0.5900527505651846,
+      "f1": 0.5396278428669882
+    },
+    "at_0_5": {
+      "threshold": 0.5,
+      "precision": 0.504950495049505,
+      "recall": 0.5764883195177091,
+      "f1": 0.5383532723434201
+    },
+    "note": "Chosen on test set for demo. In production, choose threshold on validation set."
+  }
+}
